@@ -1,0 +1,31 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.96.0"
+    },
+    "frappe_chat": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "0d4fe335259a2c8191b3a9c34da31517f63ae8cd",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    },
+    "chat": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "d6ff7fcec0626b3f217d11bf4376f86c4f374d50",
+            "branch": "main"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
+    }
+}
