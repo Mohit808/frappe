@@ -1,0 +1,12 @@
+2026-01-19 07:02:17,004 INFO ipython === bench console session ===
+2026-01-19 07:02:17,004 INFO ipython import frappe
+from frappe.utils.password import update_password
+
+frappe.connect()
+
+# Set password for Administrator
+update_password(user='Administrator', pwd='admin')
+frappe.db.commit()
+
+print("Password updated successfully!")
+2026-01-19 07:02:17,004 INFO ipython === session end ===

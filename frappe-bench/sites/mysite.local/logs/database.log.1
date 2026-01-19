@@ -1,12 +1,12 @@
-2026-01-16 11:31:40,841 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,767 WARNING database DDL Query made to DB:
 DROP USER IF EXISTS '_a4a027075afd4850'@'localhost'
-2026-01-16 11:31:40,841 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,768 WARNING database DDL Query made to DB:
 DROP DATABASE IF EXISTS `_a4a027075afd4850`
-2026-01-16 11:31:40,844 WARNING database DDL Query made to DB:
-CREATE USER '_a4a027075afd4850'@'localhost' IDENTIFIED BY 'q9OOeDs9EzWq5tze'
-2026-01-16 11:31:40,845 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,772 WARNING database DDL Query made to DB:
+CREATE USER '_a4a027075afd4850'@'localhost' IDENTIFIED BY '5nIWl2IVFBOssmoL'
+2026-01-19 05:54:34,773 WARNING database DDL Query made to DB:
 CREATE DATABASE `_a4a027075afd4850` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
-2026-01-16 11:31:40,976 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,925 WARNING database DDL Query made to DB:
 create table if not exists `__Auth` (
 				`doctype` VARCHAR(140) NOT NULL,
 				`name` VARCHAR(255) NOT NULL,
@@ -15,7 +15,7 @@ create table if not exists `__Auth` (
 				`encrypted` INT(1) NOT NULL DEFAULT 0,
 				PRIMARY KEY (`doctype`, `name`, `fieldname`)
 			) ENGINE=InnoDB ROW_FORMAT=DYNAMIC CHARACTER SET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:40,981 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,930 WARNING database DDL Query made to DB:
 create table __global_search(
 				doctype varchar(100),
 				name varchar(140),
@@ -28,14 +28,14 @@ create table __global_search(
 				COLLATE=utf8mb4_unicode_ci
 				ENGINE=MyISAM
 				CHARACTER SET=utf8mb4
-2026-01-16 11:31:40,986 WARNING database DDL Query made to DB:
+2026-01-19 05:54:34,935 WARNING database DDL Query made to DB:
 create table if not exists __UserSettings (
 			`user` VARCHAR(180) NOT NULL,
 			`doctype` VARCHAR(180) NOT NULL,
 			`data` TEXT,
 			UNIQUE(user, doctype)
 			) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:42,262 WARNING database DDL Query made to DB:
+2026-01-19 05:54:37,760 WARNING database DDL Query made to DB:
 create table `tabDocType State` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -55,19 +55,19 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:42,383 WARNING database DDL Query made to DB:
+2026-01-19 05:54:37,926 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocField` ADD COLUMN `non_negative` int(1) not null default 0, ADD COLUMN `is_virtual` int(1) not null default 0, ADD COLUMN `sort_options` int(1) not null default 0, ADD COLUMN `link_filters` json, ADD COLUMN `fetch_from` text, ADD COLUMN `show_on_timeline` int(1) not null default 0, ADD COLUMN `make_attachment_public` int(1) not null default 0, ADD COLUMN `documentation_url` varchar(140), ADD COLUMN `placeholder` varchar(140)
-2026-01-16 11:31:42,411 WARNING database DDL Query made to DB:
-ALTER TABLE `tabDocField` MODIFY `depends_on` longtext, MODIFY `fieldname` varchar(140), MODIFY `collapsible_depends_on` longtext, MODIFY `fieldtype` varchar(140) default 'Data', MODIFY `oldfieldname` varchar(140), MODIFY `oldfieldtype` varchar(140), MODIFY `mandatory_depends_on` longtext, MODIFY `label` varchar(140), MODIFY `read_only_depends_on` longtext, MODIFY `print_width` varchar(64), MODIFY `max_height` varchar(64), MODIFY `width` varchar(64), MODIFY `precision` varchar(140)
-2026-01-16 11:31:42,484 WARNING database DDL Query made to DB:
+2026-01-19 05:54:37,950 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDocField` MODIFY `precision` varchar(140), MODIFY `oldfieldname` varchar(140), MODIFY `oldfieldtype` varchar(140), MODIFY `mandatory_depends_on` longtext, MODIFY `read_only_depends_on` longtext, MODIFY `depends_on` longtext, MODIFY `fieldname` varchar(140), MODIFY `print_width` varchar(64), MODIFY `width` varchar(64), MODIFY `max_height` varchar(64), MODIFY `collapsible_depends_on` longtext, MODIFY `label` varchar(140), MODIFY `fieldtype` varchar(140) default 'Data'
+2026-01-19 05:54:38,044 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocPerm` ADD COLUMN `if_owner` int(1) not null default 0, ADD COLUMN `select` int(1) not null default 0
-2026-01-16 11:31:42,498 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,060 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocPerm` MODIFY `role` varchar(140)
-2026-01-16 11:31:42,534 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,096 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocType Action` ADD COLUMN `hidden` int(1) not null default 0, ADD COLUMN `custom` int(1) not null default 0
-2026-01-16 11:31:42,572 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,134 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocType Link` ADD COLUMN `parent_doctype` varchar(140), ADD COLUMN `table_fieldname` varchar(140), ADD COLUMN `hidden` int(1) not null default 0, ADD COLUMN `is_child_table` int(1) not null default 0, ADD COLUMN `custom` int(1) not null default 0
-2026-01-16 11:31:42,659 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,222 WARNING database DDL Query made to DB:
 create table `tabForm Tour Step` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -106,7 +106,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:42,743 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,300 WARNING database DDL Query made to DB:
 create table `tabForm Tour` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -141,13 +141,13 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:42,892 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,431 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocType` ADD COLUMN `is_calendar_and_gantt` int(1) not null default 0, ADD COLUMN `quick_entry` int(1) not null default 0, ADD COLUMN `grid_page_length` int(11) not null default 50, ADD COLUMN `rows_threshold_for_grid_search` int(11) not null default 20, ADD COLUMN `track_views` int(1) not null default 0, ADD COLUMN `queue_in_background` int(1) not null default 0, ADD COLUMN `documentation` varchar(140), ADD COLUMN `nsm_parent_field` varchar(140), ADD COLUMN `allow_events_in_timeline` int(1) not null default 0, ADD COLUMN `allow_auto_repeat` int(1) not null default 0, ADD COLUMN `make_attachments_public` int(1) not null default 0, ADD COLUMN `default_view` varchar(140), ADD COLUMN `force_re_route_to_default_view` int(1) not null default 0, ADD COLUMN `show_preview_popup` int(1) not null default 0, ADD COLUMN `default_email_template` varchar(140), ADD COLUMN `sender_name_field` varchar(140), ADD COLUMN `recipient_account_field` varchar(140), ADD COLUMN `protect_attached_files` int(1) not null default 0, ADD COLUMN `index_web_pages_for_search` int(1) not null default 1, ADD COLUMN `row_format` varchar(140) default 'Dynamic', ADD COLUMN `_comments` text, ADD COLUMN `_assign` text, ADD COLUMN `_liked_by` text
-2026-01-16 11:31:42,908 WARNING database DDL Query made to DB:
-ALTER TABLE `tabDocType` MODIFY `restrict_to_domain` varchar(140), MODIFY `search_fields` varchar(140), MODIFY `default_print_format` varchar(140), MODIFY `naming_rule` varchar(64), MODIFY `subject_field` varchar(140), MODIFY `color` varchar(140), MODIFY `migration_hash` varchar(140), MODIFY `autoname` varchar(140), MODIFY `route` varchar(140), MODIFY `icon` varchar(140), MODIFY `is_published_field` varchar(140), MODIFY `image_field` varchar(140), MODIFY `engine` varchar(140) default 'InnoDB', MODIFY `document_type` varchar(140), MODIFY `website_search_field` varchar(140), MODIFY `sort_order` varchar(140) default 'DESC', MODIFY `timeline_field` varchar(140), MODIFY `sort_field` varchar(140) default 'modified', MODIFY `_user_tags` text, MODIFY `module` varchar(140), MODIFY `sender_field` varchar(140), MODIFY `allow_rename` int(1) not null default 1, MODIFY `title_field` varchar(140)
-2026-01-16 11:31:42,918 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,446 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDocType` MODIFY `naming_rule` varchar(64), MODIFY `is_published_field` varchar(140), MODIFY `allow_rename` int(1) not null default 1, MODIFY `route` varchar(140), MODIFY `autoname` varchar(140), MODIFY `engine` varchar(140) default 'InnoDB', MODIFY `migration_hash` varchar(140), MODIFY `image_field` varchar(140), MODIFY `timeline_field` varchar(140), MODIFY `sort_field` varchar(140) default 'modified', MODIFY `_user_tags` text, MODIFY `title_field` varchar(140), MODIFY `default_print_format` varchar(140), MODIFY `search_fields` varchar(140), MODIFY `color` varchar(140), MODIFY `sort_order` varchar(140) default 'DESC', MODIFY `icon` varchar(140), MODIFY `document_type` varchar(140), MODIFY `sender_field` varchar(140), MODIFY `subject_field` varchar(140), MODIFY `module` varchar(140), MODIFY `restrict_to_domain` varchar(140), MODIFY `website_search_field` varchar(140)
+2026-01-19 05:54:38,466 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocType` ADD INDEX `module_index`(`module`)
-2026-01-16 11:31:43,054 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,605 WARNING database DDL Query made to DB:
 create table `tabRole` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -172,7 +172,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,146 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,691 WARNING database DDL Query made to DB:
 create table `tabHas Role` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -190,7 +190,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,268 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,783 WARNING database DDL Query made to DB:
 create table `tabCustom Field` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -260,7 +260,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,327 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,843 WARNING database DDL Query made to DB:
 create table `tabProperty Setter` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -291,7 +291,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,428 WARNING database DDL Query made to DB:
+2026-01-19 05:54:38,962 WARNING database DDL Query made to DB:
 create table `tabWeb Form` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -345,7 +345,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,489 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,023 WARNING database DDL Query made to DB:
 create table `tabWeb Template` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -367,7 +367,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,550 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,095 WARNING database DDL Query made to DB:
 create table `tabWeb Form Field` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -401,7 +401,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,604 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,142 WARNING database DDL Query made to DB:
 create table `tabPortal Menu Item` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -424,7 +424,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,679 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,215 WARNING database DDL Query made to DB:
 create table `tabNumber Card` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -464,7 +464,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,778 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,308 WARNING database DDL Query made to DB:
 create table `tabDashboard Chart` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -513,7 +513,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,834 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,370 WARNING database DDL Query made to DB:
 create table `tabDashboard` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -536,7 +536,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,882 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,408 WARNING database DDL Query made to DB:
 create table `tabOnboarding Permission` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -554,7 +554,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:43,981 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,475 WARNING database DDL Query made to DB:
 create table `tabOnboarding Step` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -595,7 +595,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,018 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,513 WARNING database DDL Query made to DB:
 create table `tabOnboarding Step Map` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -613,7 +613,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,065 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,562 WARNING database DDL Query made to DB:
 create table `tabModule Onboarding` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -637,7 +637,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,122 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,622 WARNING database DDL Query made to DB:
 create table `tabWorkspace Link` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -667,7 +667,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,166 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,662 WARNING database DDL Query made to DB:
 create table `tabWorkspace Chart` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -686,7 +686,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,224 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,721 WARNING database DDL Query made to DB:
 create table `tabWorkspace Shortcut` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -715,7 +715,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,271 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,765 WARNING database DDL Query made to DB:
 create table `tabWorkspace Quick List` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -735,7 +735,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,311 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,803 WARNING database DDL Query made to DB:
 create table `tabWorkspace Number Card` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -754,7 +754,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,352 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,841 WARNING database DDL Query made to DB:
 create table `tabWorkspace Custom Block` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -773,7 +773,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,425 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,914 WARNING database DDL Query made to DB:
 create table `tabWorkspace` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -806,7 +806,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,492 WARNING database DDL Query made to DB:
+2026-01-19 05:54:39,985 WARNING database DDL Query made to DB:
 create table `tabPage` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -832,7 +832,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,566 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,058 WARNING database DDL Query made to DB:
 create table `tabReport` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -866,7 +866,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,635 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,230 WARNING database DDL Query made to DB:
 create table `tabDashboard Chart Source` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -887,7 +887,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,755 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,347 WARNING database DDL Query made to DB:
 create table `tabPrint Format` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -934,7 +934,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:44,920 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,452 WARNING database DDL Query made to DB:
 create table `tabWeb Page` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -980,7 +980,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,001 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,517 WARNING database DDL Query made to DB:
 create table `tabWebsite Theme` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1017,7 +1017,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,129 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,610 WARNING database DDL Query made to DB:
 create table `tabNotification` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1062,7 +1062,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,215 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,677 WARNING database DDL Query made to DB:
 create table `tabPrint Style` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1085,7 +1085,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,275 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,747 WARNING database DDL Query made to DB:
 create table `tabClient Script` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1108,7 +1108,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,336 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,808 WARNING database DDL Query made to DB:
 create table `tabServer Script` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1141,7 +1141,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,453 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,925 WARNING database DDL Query made to DB:
 create table `tabScheduled Job Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1163,7 +1163,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,494 WARNING database DDL Query made to DB:
+2026-01-19 05:54:40,966 WARNING database DDL Query made to DB:
 create table `tabSession Default` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1181,7 +1181,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,555 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,037 WARNING database DDL Query made to DB:
 create table `tabModule Def` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1204,7 +1204,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,743 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,219 WARNING database DDL Query made to DB:
 create table `tabPackage Release` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1229,7 +1229,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,793 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,272 WARNING database DDL Query made to DB:
 create table `tabLanguage` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1252,7 +1252,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,843 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,321 WARNING database DDL Query made to DB:
 create table `tabReport Column` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1274,7 +1274,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,893 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,382 WARNING database DDL Query made to DB:
 create table `tabDeleted Document` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1297,7 +1297,7 @@ index modified(modified))
 			ROW_FORMAT=COMPRESSED
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:45,985 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,472 WARNING database DDL Query made to DB:
 create table `tabModule Profile` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1316,7 +1316,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,028 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,515 WARNING database DDL Query made to DB:
 create table `tabCommunication Link` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1337,13 +1337,13 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,047 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,537 WARNING database DDL Query made to DB:
 ALTER TABLE `tabCommunication Link`
 				ADD INDEX IF NOT EXISTS `link_doctype_link_name_index`(link_doctype, link_name)
-2026-01-16 11:31:46,058 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,549 WARNING database DDL Query made to DB:
 ALTER TABLE `tabCommunication Link`
 				ADD INDEX IF NOT EXISTS `link_doctype_link_name_communication_date_parent_index`(link_doctype, link_name, communication_date, parent)
-2026-01-16 11:31:46,105 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,596 WARNING database DDL Query made to DB:
 create table `tabScheduled Job Type` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1370,7 +1370,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,175 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,663 WARNING database DDL Query made to DB:
 create table `tabCustom DocPerm` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1407,7 +1407,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,258 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,732 WARNING database DDL Query made to DB:
 create table `tabActivity Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1441,13 +1441,13 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,278 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,754 WARNING database DDL Query made to DB:
 ALTER TABLE `tabActivity Log`
 				ADD INDEX IF NOT EXISTS `reference_doctype_reference_name_index`(reference_doctype, reference_name)
-2026-01-16 11:31:46,287 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,766 WARNING database DDL Query made to DB:
 ALTER TABLE `tabActivity Log`
 				ADD INDEX IF NOT EXISTS `timeline_doctype_timeline_name_index`(timeline_doctype, timeline_name)
-2026-01-16 11:31:46,321 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,801 WARNING database DDL Query made to DB:
 create table `tabPackage Import` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1469,7 +1469,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,381 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,872 WARNING database DDL Query made to DB:
 create table `tabUser Document Type` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1498,19 +1498,19 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,451 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,941 WARNING database DDL Query made to DB:
 ALTER TABLE `tabFile` ADD COLUMN `is_private` int(1) not null default 0, ADD COLUMN `file_type` varchar(140), ADD COLUMN `is_home_folder` int(1) not null default 0, ADD COLUMN `is_attachments_folder` int(1) not null default 0, ADD COLUMN `thumbnail_url` text, ADD COLUMN `folder` varchar(255), ADD COLUMN `is_folder` int(1) not null default 0, ADD COLUMN `attached_to_field` varchar(140), ADD COLUMN `old_parent` varchar(140), ADD COLUMN `content_hash` varchar(140), ADD COLUMN `uploaded_to_dropbox` int(1) not null default 0, ADD COLUMN `uploaded_to_google_drive` int(1) not null default 0, ADD COLUMN `_user_tags` text, ADD COLUMN `_comments` text, ADD COLUMN `_assign` text, ADD COLUMN `_liked_by` text
-2026-01-16 11:31:46,471 WARNING database DDL Query made to DB:
-ALTER TABLE `tabFile` MODIFY `file_name` varchar(140), MODIFY `attached_to_doctype` varchar(140), MODIFY `file_size` bigint(20) not null default 0, MODIFY `file_url` longtext, MODIFY `attached_to_name` varchar(140)
-2026-01-16 11:31:46,479 WARNING database DDL Query made to DB:
-ALTER TABLE `tabFile` DROP INDEX `attached_to_doctype`, DROP INDEX `attached_to_name`
-2026-01-16 11:31:46,499 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,959 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFile` MODIFY `file_name` varchar(140), MODIFY `attached_to_name` varchar(140), MODIFY `file_size` bigint(20) not null default 0, MODIFY `attached_to_doctype` varchar(140), MODIFY `file_url` longtext
+2026-01-19 05:54:41,966 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFile` DROP INDEX `attached_to_name`, DROP INDEX `attached_to_doctype`
+2026-01-19 05:54:41,984 WARNING database DDL Query made to DB:
 ALTER TABLE `tabFile`
 				ADD INDEX IF NOT EXISTS `attached_to_doctype_attached_to_name_index`(attached_to_doctype, attached_to_name)
-2026-01-16 11:31:46,513 WARNING database DDL Query made to DB:
+2026-01-19 05:54:41,996 WARNING database DDL Query made to DB:
 ALTER TABLE `tabFile`
 				ADD INDEX IF NOT EXISTS `file_url_index`(file_url(100))
-2026-01-16 11:31:46,560 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,042 WARNING database DDL Query made to DB:
 create table `tabComment` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1539,10 +1539,10 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,583 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,063 WARNING database DDL Query made to DB:
 ALTER TABLE `tabComment`
 				ADD INDEX IF NOT EXISTS `reference_doctype_reference_name_index`(reference_doctype, reference_name)
-2026-01-16 11:31:46,619 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,097 WARNING database DDL Query made to DB:
 create table `tabUser Type Module` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1560,7 +1560,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,662 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,140 WARNING database DDL Query made to DB:
 create table `tabAmended Document Naming Settings` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1579,7 +1579,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,706 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,181 WARNING database DDL Query made to DB:
 create table `tabScheduler Event` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1599,7 +1599,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,753 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,223 WARNING database DDL Query made to DB:
 create table `tabView Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1621,7 +1621,7 @@ index modified(modified))
 			ROW_FORMAT=COMPRESSED
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,867 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,321 WARNING database DDL Query made to DB:
 create table `tabPrepared Report` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1648,7 +1648,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:46,999 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,451 WARNING database DDL Query made to DB:
 create table `tabUser Type` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1670,7 +1670,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,054 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,506 WARNING database DDL Query made to DB:
 create table `tabTransaction Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1698,7 +1698,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,111 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,562 WARNING database DDL Query made to DB:
 create table `tabUser Invitation` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1725,7 +1725,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,268 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,722 WARNING database DDL Query made to DB:
 create table `tabUser` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1809,7 +1809,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,317 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,802 WARNING database DDL Query made to DB:
 create table `tabBlock Module` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1827,7 +1827,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,414 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,897 WARNING database DDL Query made to DB:
 create table `tabSubmission Queue` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1852,7 +1852,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,460 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,942 WARNING database DDL Query made to DB:
 create table `tabLogs To Clear` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1871,7 +1871,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,507 WARNING database DDL Query made to DB:
+2026-01-19 05:54:42,986 WARNING database DDL Query made to DB:
 create table `tabError Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1896,7 +1896,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,550 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,036 WARNING database DDL Query made to DB:
 create table `tabUser Role` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1914,7 +1914,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,598 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,091 WARNING database DDL Query made to DB:
 create table `tabDocument Naming Rule Condition` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1934,7 +1934,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,650 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,145 WARNING database DDL Query made to DB:
 create table `tabDocShare` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -1965,13 +1965,13 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,673 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,167 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocShare`
 				ADD INDEX IF NOT EXISTS `user_share_doctype_index`(user, share_doctype)
-2026-01-16 11:31:47,687 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,179 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDocShare`
 				ADD INDEX IF NOT EXISTS `share_doctype_share_name_index`(share_doctype, share_name)
-2026-01-16 11:31:47,741 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,243 WARNING database DDL Query made to DB:
 create table `tabData Import` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2000,7 +2000,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,786 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,294 WARNING database DDL Query made to DB:
 create table `tabData Import Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2025,7 +2025,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,834 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,344 WARNING database DDL Query made to DB:
 create table `tabCustom Role` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2046,7 +2046,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,874 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,389 WARNING database DDL Query made to DB:
 create table `tabLog Setting User` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2064,7 +2064,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:47,920 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,436 WARNING database DDL Query made to DB:
 create table `tabPackage` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2086,7 +2086,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,032 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,543 WARNING database DDL Query made to DB:
 create table `tabCommunication` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2142,16 +2142,16 @@ index modified(modified))
 			ROW_FORMAT=COMPRESSED
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,147 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,651 WARNING database DDL Query made to DB:
 ALTER TABLE `tabCommunication`
 				ADD INDEX IF NOT EXISTS `status_communication_type_index`(status, communication_type)
-2026-01-16 11:31:48,158 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,661 WARNING database DDL Query made to DB:
 ALTER TABLE `tabCommunication`
 				ADD INDEX IF NOT EXISTS `message_id_index`(message_id(140))
-2026-01-16 11:31:48,173 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,675 WARNING database DDL Query made to DB:
 ALTER TABLE `tabCommunication`
 				ADD INDEX IF NOT EXISTS `comm_ref_type_date_idx`(reference_doctype, reference_name, communication_date, communication_type)
-2026-01-16 11:31:48,216 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,715 WARNING database DDL Query made to DB:
 create table `tabUser Permission` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2177,7 +2177,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,325 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,802 WARNING database DDL Query made to DB:
 create table `tabDomain` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2196,7 +2196,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,372 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,851 WARNING database DDL Query made to DB:
 create table `tabInstalled Application` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2218,7 +2218,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,415 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,889 WARNING database DDL Query made to DB:
 create table `tabUser Group` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2236,7 +2236,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,468 WARNING database DDL Query made to DB:
+2026-01-19 05:54:43,947 WARNING database DDL Query made to DB:
 create table `tabSuccess Action` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2259,7 +2259,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,515 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,019 WARNING database DDL Query made to DB:
 create table `tabDocument Share Key` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2283,7 +2283,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,583 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,072 WARNING database DDL Query made to DB:
 create table `tabTranslation` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2309,7 +2309,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,645 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,132 WARNING database DDL Query made to DB:
 create table `tabUser Email` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2331,7 +2331,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,700 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,183 WARNING database DDL Query made to DB:
 create table `tabNavbar Item` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2355,7 +2355,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,818 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,283 WARNING database DDL Query made to DB:
 create table `tabPatch Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2376,7 +2376,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,885 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,332 WARNING database DDL Query made to DB:
 create table `tabReport Filter` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2400,7 +2400,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:48,971 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,372 WARNING database DDL Query made to DB:
 create table `tabSMS Parameter` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2420,7 +2420,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,163 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,489 WARNING database DDL Query made to DB:
 create table `tabVersion` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2441,10 +2441,10 @@ index modified(modified))
 			ROW_FORMAT=COMPRESSED
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,194 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,508 WARNING database DDL Query made to DB:
 ALTER TABLE `tabVersion`
 				ADD INDEX IF NOT EXISTS `ref_doctype_docname_index`(ref_doctype, docname)
-2026-01-16 11:31:49,302 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,604 WARNING database DDL Query made to DB:
 create table `tabRole Profile` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2463,7 +2463,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,395 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,697 WARNING database DDL Query made to DB:
 create table `tabUser Select Document Type` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2481,7 +2481,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,445 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,745 WARNING database DDL Query made to DB:
 create table `tabDynamic Link` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2501,10 +2501,10 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,464 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,768 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDynamic Link`
 				ADD INDEX IF NOT EXISTS `link_doctype_link_name_index`(link_doctype, link_name)
-2026-01-16 11:31:49,509 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,813 WARNING database DDL Query made to DB:
 create table `tabDocument Naming Rule` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2528,7 +2528,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,591 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,897 WARNING database DDL Query made to DB:
 create table `tabUser Group Member` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2546,7 +2546,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,657 WARNING database DDL Query made to DB:
+2026-01-19 05:54:44,961 WARNING database DDL Query made to DB:
 create table `tabAccess Log` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2575,7 +2575,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:49,956 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,284 WARNING database DDL Query made to DB:
 create table `tabUser Social Login` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2595,12 +2595,12 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,045 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,378 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDefaultValue` MODIFY `defkey` varchar(140)
-2026-01-16 11:31:50,067 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,399 WARNING database DDL Query made to DB:
 ALTER TABLE `tabDefaultValue`
 				ADD INDEX IF NOT EXISTS `defaultvalue_parent_parenttype_index`(parent, parenttype)
-2026-01-16 11:31:50,098 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,430 WARNING database DDL Query made to DB:
 create table `tabHas Domain` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2618,7 +2618,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,405 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,757 WARNING database DDL Query made to DB:
 create table `tabColor` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2637,7 +2637,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,532 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,895 WARNING database DDL Query made to DB:
 create table `tabWebsite Slideshow Item` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2658,7 +2658,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,584 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,949 WARNING database DDL Query made to DB:
 create table `tabWeb Page Block` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2688,7 +2688,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,631 WARNING database DDL Query made to DB:
+2026-01-19 05:54:45,998 WARNING database DDL Query made to DB:
 create table `tabTop Bar Item` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2710,7 +2710,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,685 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,051 WARNING database DDL Query made to DB:
 create table `tabHelp Category` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2733,7 +2733,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,817 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,179 WARNING database DDL Query made to DB:
 create table `tabSocial Link Settings` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2753,7 +2753,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,860 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,224 WARNING database DDL Query made to DB:
 create table `tabWeb Template Field` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2776,7 +2776,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,899 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,265 WARNING database DDL Query made to DB:
 create table `tabAbout Us Team Member` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2796,7 +2796,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:50,956 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,315 WARNING database DDL Query made to DB:
 create table `tabDiscussion Reply` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2816,7 +2816,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,000 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,358 WARNING database DDL Query made to DB:
 create table `tabPersonal Data Download Request` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2837,7 +2837,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,074 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,440 WARNING database DDL Query made to DB:
 create table `tabBlog Post` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2876,7 +2876,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,151 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,541 WARNING database DDL Query made to DB:
 create table `tabWebsite Meta Tag` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2895,7 +2895,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,194 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,589 WARNING database DDL Query made to DB:
 create table `tabWebsite Sidebar` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2914,7 +2914,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,244 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,646 WARNING database DDL Query made to DB:
 create table `tabBlogger` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2938,7 +2938,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,375 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,835 WARNING database DDL Query made to DB:
 create table `tabCompany History` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2957,7 +2957,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,425 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,881 WARNING database DDL Query made to DB:
 create table `tabWebsite Theme Ignore App` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2975,7 +2975,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,472 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,939 WARNING database DDL Query made to DB:
 create table `tabMarketing Campaign` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -2994,9 +2994,9 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,521 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,984 WARNING database DDL Query made to DB:
 create sequence if not exists web_form_list_column_id_seq nocache nocycle
-2026-01-16 11:31:51,529 WARNING database DDL Query made to DB:
+2026-01-19 05:54:46,992 WARNING database DDL Query made to DB:
 create table `tabWeb Form List Column` (
 			name bigint primary key,
 			creation datetime(6),
@@ -3017,7 +3017,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,607 WARNING database DDL Query made to DB:
+2026-01-19 05:54:47,068 WARNING database DDL Query made to DB:
 create table `tabWebsite Route Redirect` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -3037,7 +3037,7 @@ index parent(parent))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,653 WARNING database DDL Query made to DB:
+2026-01-19 05:54:47,119 WARNING database DDL Query made to DB:
 create table `tabWebsite Route Meta` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -3055,7 +3055,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,702 WARNING database DDL Query made to DB:
+2026-01-19 05:54:47,194 WARNING database DDL Query made to DB:
 create table `tabPersonal Data Deletion Request` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -3076,7 +3076,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,757 WARNING database DDL Query made to DB:
+2026-01-19 05:54:47,245 WARNING database DDL Query made to DB:
 create table `tabWebsite Slideshow` (
 			name varchar(140) primary key,
 			creation datetime(6),
@@ -3096,7 +3096,7 @@ index modified(modified))
 			ROW_FORMAT=DYNAMIC
 			CHARACTER SET=utf8mb4
 			COLLATE=utf8mb4_unicode_ci
-2026-01-16 11:31:51,801 WARNING database DDL Query made to DB:
+2026-01-19 05:54:47,290 WARNING database DDL Query made to DB:
 create table `tabDiscussion Topic` (
 			name varchar(140) primary key,
 			creation datetime(6),
